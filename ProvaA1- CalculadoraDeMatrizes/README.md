@@ -148,5 +148,5 @@ A divisão só poderá ser executada se a matriz divisora for quadrada e possuir
 - A memória dinâmica é liberada ao encerrar o programa.
 
 ## Autor
-
-Projeto desenvolvido para fins acadêmicos.
+### Pedro Luiz 
+Projeto desenvolvido para fins acadêmicos. O código é livre para quem quiser usar
